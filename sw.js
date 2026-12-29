@@ -1,7 +1,7 @@
-const REV="d0608a57b6900dd7";
+const REV="b104271e14d734a9";
 const PREFIX="sciencequest-applied-pages-shell-";
 const CACHE=PREFIX+REV;
-const ASSETS=["/sciencequest-applied/app.js","/sciencequest-applied/cloud-api.js","/sciencequest-applied/cloud-page.css","/sciencequest-applied/cloud-status.js","/sciencequest-applied/cloud-sync.js","/sciencequest-applied/cloud-ui.js","/sciencequest-applied/cloud-view.js","/sciencequest-applied/cloud-wire.js","/sciencequest-applied/cloud.html","/sciencequest-applied/data.js","/sciencequest-applied/engine.js","/sciencequest-applied/firebase-config.js","/sciencequest-applied/game-adapter.js","/sciencequest-applied/game-config.js","/sciencequest-applied/icon-192.png","/sciencequest-applied/icon-512.png","/sciencequest-applied/icon-maskable-512.png","/sciencequest-applied/icon.svg","/sciencequest-applied/","/sciencequest-applied/labs.js","/sciencequest-applied/manifest.webmanifest","/sciencequest-applied/profile-store.js","/sciencequest-applied/pwa.js","/sciencequest-applied/style.css"];
+const ASSETS=["/sciencequest-applied/app.js","/sciencequest-applied/cloud-api.js","/sciencequest-applied/cloud-page.css","/sciencequest-applied/cloud-status-controller.js","/sciencequest-applied/cloud-status-model.js","/sciencequest-applied/cloud-status.css","/sciencequest-applied/cloud-status.js","/sciencequest-applied/cloud-sync.js","/sciencequest-applied/cloud-ui.js","/sciencequest-applied/cloud-view.js","/sciencequest-applied/cloud-wire.js","/sciencequest-applied/cloud.html","/sciencequest-applied/data.js","/sciencequest-applied/engine.js","/sciencequest-applied/feedback-model.js","/sciencequest-applied/feedback.css","/sciencequest-applied/feedback.html","/sciencequest-applied/feedback.js","/sciencequest-applied/firebase-config.js","/sciencequest-applied/game-adapter.js","/sciencequest-applied/game-config.js","/sciencequest-applied/icon-192.png","/sciencequest-applied/icon-512.png","/sciencequest-applied/icon-maskable-512.png","/sciencequest-applied/icon.svg","/sciencequest-applied/","/sciencequest-applied/labs.js","/sciencequest-applied/manifest.webmanifest","/sciencequest-applied/profile-store.js","/sciencequest-applied/pwa.js","/sciencequest-applied/style.css"];
 const paths=new Set(ASSETS);
 const absolute=path=>new URL(path,self.location.origin).href;
 function good(path,response){
@@ -30,6 +30,7 @@ self.addEventListener('message',event=>{
  })())
 });
 self.addEventListener('fetch',event=>{
- const req=event.request,u=new URL(req.url);if(req.method!=='GET'||u.origin!==self.location.origin||!paths.has(u.pathname)||u.search)return;
+ const req=event.request,u=new URL(req.url);if(req.method!=='GET'||u.origin!==self.location.origin||!paths.has(u.pathname))return;
+ if(u.search&&!(u.pathname==='/sciencequest-applied/feedback.html'&&['?lang=en','?lang=ms'].includes(u.search)))return;
  event.respondWith((async()=>{const c=await caches.open(CACHE);const hit=await c.match(absolute(u.pathname));if(hit)return hit;return fetch(req)})())
 });

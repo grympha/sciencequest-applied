@@ -15,6 +15,7 @@ export function startCloudUI({connect=defaultConnect,go=()=>{location.href='./'}
   const logged=!!user,id=user?.uid,guest=hasProgress(slot(null)),local=logged&&hasProgress(slot(id));
   const a=cloudActions({logged,local,guest,remote:!!remote,ready});
   doc.documentElement.lang=language?'ms':'en';
+  const feedbackLink=$('feedback-link');if(feedbackLink)feedbackLink.href='./feedback.html?lang='+(language?'ms':'en');
   for(const el of doc.querySelectorAll('[data-en][data-bm]'))el.textContent=T(el.dataset.en,el.dataset.bm);
   $('language').textContent=language?'EN':'BM';$('language').setAttribute('aria-label',T('Bahasa Melayu','English'));
   $('status').textContent=T(...stat);
