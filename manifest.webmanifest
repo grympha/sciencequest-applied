@@ -1,0 +1,10 @@
+{
+ "id":"/sciencequest-applied/","name":"ScienceQuest Applied","short_name":"ScienceQuest Applied",
+ "description":"Independent science practice studio for adult learners 18+.",
+ "start_url":"/sciencequest-applied/","scope":"/sciencequest-applied/","display":"standalone","background_color":"#101528","theme_color":"#101528",
+ "icons":[
+ {"src":"/sciencequest-applied/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+ {"src":"/sciencequest-applied/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+ {"src":"/sciencequest-applied/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+ ]
+}

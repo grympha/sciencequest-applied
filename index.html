@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-applied-science-shell>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101528">
+<meta name="description" content="ScienceQuest Applied: an independent science practice studio for adults 18+. Interpret evidence, solve practical scenarios and explore fictional digital models.">
+<title>ScienceQuest Applied — Adult Science Studio</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./cloud-page.css">
+</head>
+<body>
+<header>
+ <a class="brand" href="./" aria-label="ScienceQuest Applied"><span class="brand-mark"><img src="./icon.svg" alt=""></span><span>SCIENCEQUEST <b>APPLIED</b><small id="strap">INDEPENDENT SCIENCE STUDIO</small></span></a>
+ <div class="head-controls"><span class="adult-badge" id="age-label">18+ ADULT LEARNING</span><button id="language" aria-label="Switch language">BM</button></div>
+</header>
+<nav aria-label="Main navigation" id="nav"></nav>
+<aside class="cloud-bar" id="beyond-cloud-controls" aria-label="Cloud saves"><div><strong id="cloud-mode">Guest mode</strong><p id="cloud-status" role="status">Progress saved on this device.</p></div><div class="cloud-bar-actions"><a id="cloud-link" href="./cloud.html">Cloud saves / Google</a><button id="cloud-sync-now" hidden>Sync now</button></div></aside>
+<main id="app" tabindex="-1"></main>
+<aside class="pwa" aria-label="Installation and offline use">
+ <div><strong id="pwa-title">Offline studio</strong><p id="pwa-status" role="status">Preparing application…</p></div>
+ <div class="pwa-buttons"><button id="pwa-install">Install help</button><button id="pwa-update" hidden>Update app</button></div>
+ <p id="pwa-help" hidden></p><a id="pwa-recovery" href="./recover.html" hidden>Repair app files</a>
+</aside>
+<footer><div><b>ScienceQuest Applied</b> <span>· v1.0 Beta</span></div><p id="privacy-footer">Adult practice 18+ · local guest progress or optional Google cloud saves</p></footer>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
