@@ -4,7 +4,7 @@ import {currentProfile,selectProfile,slot,meta,setMeta} from './profile-store.js
 import {SAVE_KEY} from './engine.js';
 import {pack,unpack,apply,fresh,hasProgress,summary} from './game-adapter.js';
 import {MAX_BYTES} from './cloud-wire.js';
-const GAMES=['gaji-challenge','business-adventure','mathquest-applied','sciencequest-applied'];
+const GAMES=['gaji-challenge','business-adventure','mathquest-applied','sciencequest-applied','scam-shield'];
 export function startCloudUI({connect=defaultConnect,go=()=>{location.href='./'},doc=document}={}){
  const $=id=>doc.getElementById(id);
  let language=0,api,user=null,remote=null,ready=false,busy=false,stat=['Connecting securely…','Menyambung dengan selamat…'];

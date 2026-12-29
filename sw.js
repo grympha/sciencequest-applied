@@ -1,4 +1,4 @@
-const REV="4ea12ce3583b3513";
+const REV="d0608a57b6900dd7";
 const PREFIX="sciencequest-applied-pages-shell-";
 const CACHE=PREFIX+REV;
 const ASSETS=["/sciencequest-applied/app.js","/sciencequest-applied/cloud-api.js","/sciencequest-applied/cloud-page.css","/sciencequest-applied/cloud-status.js","/sciencequest-applied/cloud-sync.js","/sciencequest-applied/cloud-ui.js","/sciencequest-applied/cloud-view.js","/sciencequest-applied/cloud-wire.js","/sciencequest-applied/cloud.html","/sciencequest-applied/data.js","/sciencequest-applied/engine.js","/sciencequest-applied/firebase-config.js","/sciencequest-applied/game-adapter.js","/sciencequest-applied/game-config.js","/sciencequest-applied/icon-192.png","/sciencequest-applied/icon-512.png","/sciencequest-applied/icon-maskable-512.png","/sciencequest-applied/icon.svg","/sciencequest-applied/","/sciencequest-applied/labs.js","/sciencequest-applied/manifest.webmanifest","/sciencequest-applied/profile-store.js","/sciencequest-applied/pwa.js","/sciencequest-applied/style.css"];
