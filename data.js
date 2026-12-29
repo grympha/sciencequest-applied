@@ -1,4 +1,4 @@
-// Original practical science examples for adult learners; all observations are fictional.
+// Original practical science examples; all observations are fictional.
 export const pair=(en,bm)=>[en,bm];
 const p=pair;
 const q=(prompt,correct,a,b,why)=>({prompt,options:[correct,a,b],correct:0,why});
