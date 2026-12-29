@@ -44,9 +44,9 @@ export function createSession(level,track,rng=Math.random){
    const base=bank[level][id],g=generated(level,id,rng);
    questions.push(...shuffle([...base,g].map(q=>({...q,track:id})),rng).slice(0,track==='mixed'?2:5))
  }
- return {level,track,questions:shuffle(questions,rng).map(q=>optionOrder(q,rng)),index:0,answers:[],selected:null,locked:false,complete:false};
+ return {level,track,questions:shuffle(questions,rng).map(q=>optionOrder(q,rng)),index:0,answers:[],selectedAnswers:[],selected:null,locked:false,complete:false};
 }
-export function respond(s,choice){if(!s||s.complete||s.locked||!s.questions[s.index]?.order.includes(choice))return null;s.selected=choice;s.locked=true;const good=choice===s.questions[s.index].correct;s.answers.push(good);return good}
+export function respond(s,choice){if(!s||s.complete||s.locked||!s.questions[s.index]?.order.includes(choice))return null;s.selected=choice;s.locked=true;const good=choice===s.questions[s.index].correct;s.answers.push(good);s.selectedAnswers.push(choice);return good}
 export function continueSession(s){if(!s||s.complete||!s.locked)return false;s.index++;s.locked=false;s.selected=null;s.complete=s.index===s.questions.length;return true}
 export const blank=()=>({v:1,language:0,level:'foundation',sessions:0,correct:0,attempted:0,stats:{},history:[],labs:{},labHistory:[]});
 const safeStat=v=>({runs:bounded(v?.runs),best:bounded(v?.best,100),correct:bounded(v?.correct),attempted:bounded(v?.attempted)});

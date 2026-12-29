@@ -23,3 +23,5 @@
 .cloud-danger{color:var(--error);border-color:#ba877f}.cloud-help p{margin:.6rem 0}
 @media(max-width:800px){.cloud-columns{grid-template-columns:minmax(0,1fr)}.cloud-page .cloud-hero{grid-template-columns:minmax(0,1fr) minmax(130px,180px)}}
 @media(max-width:540px){.cloud-bar{width:calc(100% - 1.4rem);padding:.65rem .8rem;gap:.3rem}.cloud-bar-actions{width:100%}.cloud-page .cloud-hero{grid-template-columns:minmax(0,1fr)}.cloud-instrument{display:none}.cloud-record{grid-template-columns:30px minmax(0,1fr) auto;padding:.6rem;gap:.45rem}.cloud-icon{width:30px;height:30px}.cloud-panel .pill{padding:.3rem .4rem}.cloud-choice{padding:.7rem}}
+
+.cloud-help>a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem 0}

@@ -6,3 +6,24 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 .brand{min-height:44px}#pwa-recovery{min-height:44px;align-items:center}#pwa-recovery:not([hidden]){display:inline-flex}
+
+/* Keyboard and briefing-review accessibility */
+.question:focus,.feedback[tabindex]:focus,#lab-question:focus{outline:3px solid var(--lavender);outline-offset:4px;border-radius:5px}
+summary:focus-visible{outline:3px solid var(--lavender);outline-offset:3px}
+.briefing-review{text-align:left;margin-top:1.6rem;border-top:1px solid var(--line);padding-top:1.15rem;min-width:0}
+.briefing-review h2{color:var(--amber)}
+.review-item{border:1px solid #536180;border-radius:9px;background:#1c273f;margin:.6rem 0;overflow-wrap:anywhere}
+.review-item>summary{cursor:pointer;min-height:44px;padding:.85rem .9rem;display:grid;grid-template-columns:1rem minmax(0,1fr) auto;align-items:start;gap:.55rem;font-weight:650;list-style:none;line-height:1.5}
+.review-item>summary::-webkit-details-marker{display:none}
+.review-item>summary::before{content:'+';font-weight:800;color:var(--lavender);font-size:1.05rem;line-height:1.4}
+.review-item[open]>summary::before{content:'−'}
+.review-question{min-width:0}
+.review-chip{font-size:.78rem;font-weight:750;padding:.22rem .45rem;border:1px solid #63718d;border-radius:5px;background:#202b46;white-space:nowrap;color:var(--muted)}
+.review-good{color:var(--good);border-color:#89b9a0;background:#263a40}
+.review-missed{color:var(--amber);border-color:#998263;background:#39303a}
+.review-body{padding:.8rem .9rem 1rem;border-top:1px solid var(--line);color:#d1d8e9}
+.review-body p{margin:.35rem 0;font-size:.95rem}
+.review-body strong{color:var(--ink)}
+.recovery-panel a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem 0;font-weight:700}
+@media(max-width:800px){.hero-instrument{width:min(100%,530px);justify-self:center}}
+@media(max-width:540px){.review-item>summary{padding:.65rem .65rem;gap:.35rem;grid-template-columns:.85rem minmax(0,1fr) auto}.review-body{padding:.65rem}.review-chip{font-size:.73rem;padding:.2rem .3rem}}
